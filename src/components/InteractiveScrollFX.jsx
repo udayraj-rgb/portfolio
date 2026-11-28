@@ -171,10 +171,10 @@ export default function InteractiveScrollFX() {
           aria-hidden="true"
         />
 
-        {/* Bottom-Right Indigo / Violet Deep Ambient Orb */}
+        {/* Bottom-Right Cyan / Cobalt Ambient Orb */}
         <div
           ref={orb3Ref}
-          className="absolute bottom-10 -right-40 w-[600px] h-[600px] rounded-full bg-[radial-gradient(circle,rgba(139,92,246,0.07)_0%,rgba(139,92,246,0.01)_60%,transparent_75%)] blur-[120px]"
+          className="absolute bottom-10 -right-40 w-[600px] h-[600px] rounded-full bg-[radial-gradient(circle,rgba(59,130,246,0.14)_0%,rgba(6,182,212,0.08)_40%,transparent_75%)] blur-[120px]"
           aria-hidden="true"
         />
       </div>

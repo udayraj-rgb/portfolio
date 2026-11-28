@@ -30,9 +30,9 @@ export default function ScrollSection({
   duration = 0.8,
   stagger = 0,
   distance = 40,
-  threshold = "top 80%",
+  threshold = "top 85%",
   selector = undefined,
-  once = false,
+  once = true,
   as: Component = "section",
   style = {},
   ...props

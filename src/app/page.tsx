@@ -337,9 +337,15 @@ export default function Home() {
           id="contact"
           direction="up"
           duration={0.8}
-          threshold="top 80%"
-          className="py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-t border-subtle-border"
+          threshold="top 85%"
+          once={true}
+          className="py-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto border-t border-subtle-border relative"
         >
+          {/* Ambient luminous glow ensuring the contact area is vibrant and never dull */}
+          <div
+            className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[650px] h-[350px] bg-gradient-to-r from-blue-600/15 via-cyan-500/10 to-indigo-600/15 rounded-full blur-[140px] pointer-events-none -z-10"
+            aria-hidden="true"
+          />
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
             <div>
               <div className="flex items-center gap-3 mb-2">

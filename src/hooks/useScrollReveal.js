@@ -29,9 +29,9 @@ export function useScrollReveal({
   duration = 0.8,
   stagger = 0,
   distance = 40,
-  threshold = "top 80%",
+  threshold = "top 85%",
   selector = undefined,
-  once = false,
+  once = true,
 } = {}) {
   const containerRef = useRef(null);
 
@@ -65,10 +65,10 @@ export function useScrollReveal({
         ? containerRef.current.querySelectorAll(selector)
         : containerRef.current;
 
-      // 1. Entrance & Re-engagement reveal (triggers on enter and onEnterBack when scrolling UP)
+      // Entrance reveal: animates smoothly to full brightness (opacity: 1) and stays 100% visible
       gsap.fromTo(
         targets,
-        { x, y, opacity: 0.15, scale: 0.98 },
+        { x, y, opacity: 0, scale: 0.98 },
         {
           x: 0,
           y: 0,
@@ -82,24 +82,11 @@ export function useScrollReveal({
           scrollTrigger: {
             trigger: containerRef.current,
             start: threshold,
-            toggleActions: once
-              ? "play none none none"
-              : "restart none restart none",
+            toggleActions: "play none none none",
+            once: true,
           },
         }
       );
-
-      // 2. Smooth parallax depth scrub that stays continuously responsive when scrolling up and down
-      gsap.to(targets, {
-        y: -16,
-        ease: "none",
-        scrollTrigger: {
-          trigger: containerRef.current,
-          start: "top bottom",
-          end: "bottom top",
-          scrub: 1.2,
-        },
-      });
     },
     {
       scope: containerRef,

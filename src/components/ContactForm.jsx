@@ -327,10 +327,10 @@ export default function ContactForm() {
                   onBlur={() => handleBlur("name")}
                   placeholder="Alex Morgan"
                   aria-invalid={touched.name && !!errors.name}
-                  className={`w-full px-4 py-2.5 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-500 focus:outline-none focus:ring-2 transition-all ${
+                  className={`w-full px-4 py-2.5 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-400 focus:outline-none focus:ring-2 transition-all ${
                     touched.name && errors.name
                       ? "border-red-500/60 focus:ring-red-500/30"
-                      : "border-slate-800 focus:border-blue-500 focus:ring-blue-500/20"
+                      : "border-slate-800 hover:border-slate-700 focus:border-blue-500 focus:ring-blue-500/20"
                   }`}
                 />
                 {touched.name && errors.name && (
@@ -359,10 +359,10 @@ export default function ContactForm() {
                   onBlur={() => handleBlur("email")}
                   placeholder="alex@example.com"
                   aria-invalid={touched.email && !!errors.email}
-                  className={`w-full px-4 py-2.5 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-500 focus:outline-none focus:ring-2 transition-all ${
+                  className={`w-full px-4 py-2.5 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-400 focus:outline-none focus:ring-2 transition-all ${
                     touched.email && errors.email
                       ? "border-red-500/60 focus:ring-red-500/30"
-                      : "border-slate-800 focus:border-blue-500 focus:ring-blue-500/20"
+                      : "border-slate-800 hover:border-slate-700 focus:border-blue-500 focus:ring-blue-500/20"
                   }`}
                 />
                 {touched.email && errors.email && (
@@ -392,10 +392,10 @@ export default function ContactForm() {
                 onBlur={() => handleBlur("subject")}
                 placeholder="Enterprise Architecture Consulting Inquiry"
                 aria-invalid={touched.subject && !!errors.subject}
-                className={`w-full px-4 py-2.5 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-500 focus:outline-none focus:ring-2 transition-all ${
+                className={`w-full px-4 py-2.5 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-400 focus:outline-none focus:ring-2 transition-all ${
                   touched.subject && errors.subject
                     ? "border-red-500/60 focus:ring-red-500/30"
-                    : "border-slate-800 focus:border-blue-500 focus:ring-blue-500/20"
+                    : "border-slate-800 hover:border-slate-700 focus:border-blue-500 focus:ring-blue-500/20"
                 }`}
               />
               {touched.subject && errors.subject && (
@@ -429,10 +429,10 @@ export default function ContactForm() {
                 onBlur={() => handleBlur("message")}
                 placeholder="Describe your technical requirements, architecture scope, or project timeline..."
                 aria-invalid={touched.message && !!errors.message}
-                className={`w-full px-4 py-3 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-500 focus:outline-none focus:ring-2 transition-all resize-none ${
+                className={`w-full px-4 py-3 rounded-xl border text-sm bg-[#0b0f19] text-white placeholder-slate-400 focus:outline-none focus:ring-2 transition-all resize-none ${
                   touched.message && errors.message
                     ? "border-red-500/60 focus:ring-red-500/30"
-                    : "border-slate-800 focus:border-blue-500 focus:ring-blue-500/20"
+                    : "border-slate-800 hover:border-slate-700 focus:border-blue-500 focus:ring-blue-500/20"
                 }`}
               />
               {touched.message && errors.message && (
