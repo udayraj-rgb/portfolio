@@ -56,7 +56,7 @@ const roles = [
   "Software Engineer",
   "Backend & Cloud Systems",
   "Distributed Systems Developer",
-  "200+ LeetCode Problem Solver",
+  "300+ LeetCode Problem Solver",
 ];
 
 export default function Hero() {

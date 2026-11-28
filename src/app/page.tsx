@@ -116,7 +116,7 @@ export default function Home() {
                   </div>
                   <div className="text-right shrink-0">
                     <span className="text-2xl font-black text-cyan-400 font-mono">
-                      9.59
+                      9.56
                     </span>
                     <span className="text-xs text-slate-500 block">/ 10.00 CGPA</span>
                   </div>
@@ -133,7 +133,7 @@ export default function Home() {
                     </li>
                     <li className="flex items-start gap-2">
                       <Sparkles className="w-4 h-4 text-[#3b82f6] shrink-0 mt-0.5" />
-                      <span>Solved 200+ LeetCode problems in Data Structures and Algorithms</span>
+                      <span>Solved 300+ LeetCode problems in Data Structures and Algorithms</span>
                     </li>
                     <li className="flex items-start gap-2">
                       <Sparkles className="w-4 h-4 text-[#3b82f6] shrink-0 mt-0.5" />
@@ -219,11 +219,11 @@ export default function Home() {
                   Industry Certifications & Accreditations
                 </h3>
                 <p className="text-sm text-slate-400">
-                  Verified credentials from Oracle, MongoDB, ServiceNow, NPTEL & Google
+                  Verified credentials from Oracle, MongoDB, ServiceNow, Visa, NPTEL & Google
                 </p>
               </div>
             </div>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-2 hover:border-amber-400/40 transition-colors">
                 <span className="text-xs font-mono text-amber-400 font-semibold block">ORACLE</span>
                 <p className="text-sm sm:text-base font-bold text-white">Oracle Certified Foundations Associate</p>
@@ -240,6 +240,18 @@ export default function Home() {
                 <span className="text-xs font-mono text-cyan-400 font-semibold block">SERVICENOW</span>
                 <p className="text-sm sm:text-base font-bold text-white">Certified System Administrator (CSA)</p>
                 <p className="text-xs sm:text-sm text-slate-400">ServiceNow Enterprise Administration</p>
+              </div>
+
+              <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-2 hover:border-blue-500/40 transition-colors">
+                <span className="text-xs font-mono text-blue-400 font-semibold block">VISA</span>
+                <p className="text-sm sm:text-base font-bold text-white">Payments Cybersecurity Certification</p>
+                <p className="text-xs sm:text-sm text-blue-400/90 font-medium">VISA Payments & Security</p>
+              </div>
+
+              <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-2 hover:border-teal-400/40 transition-colors">
+                <span className="text-xs font-mono text-teal-400 font-semibold block">NPTEL • IIT KHARAGPUR</span>
+                <p className="text-sm sm:text-base font-bold text-white">Internet of Things (IoT)</p>
+                <p className="text-xs sm:text-sm text-teal-400/90 font-medium">Elite + Gold Medal (Top 5%)</p>
               </div>
 
               <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-2 hover:border-yellow-400/40 transition-colors">

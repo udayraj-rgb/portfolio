@@ -52,6 +52,13 @@ const skillsData = [
     description: "Real-time services, webhooks, and WhatsApp demand-response notification alerts.",
     icon: Cpu,
   },
+  {
+    name: "FastAPI",
+    category: "Backend",
+    level: "Advanced",
+    description: "Asynchronous high-performance REST APIs, Pydantic validation, and ML model serving.",
+    icon: Zap,
+  },
   // Languages
   {
     name: "Java",
@@ -149,6 +156,13 @@ const skillsData = [
     level: "Advanced",
     description: "Interactive responsive interfaces, state management, and modern component architecture.",
     icon: Boxes,
+  },
+  {
+    name: "TypeScript",
+    category: "Frontend",
+    level: "Advanced",
+    description: "Type-safe interfaces, generics, modern tooling, and GIS mapping component architecture.",
+    icon: Code2,
   },
   {
     name: "HTML5 & CSS3",

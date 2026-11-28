@@ -14,7 +14,7 @@ const statsData = [
   {
     id: "cgpa",
     icon: GraduationCap,
-    target: 9.59,
+    target: 9.56,
     prefix: "",
     suffix: "",
     decimals: 2,
@@ -24,7 +24,7 @@ const statsData = [
   {
     id: "leetcode",
     icon: Binary,
-    target: 200,
+    target: 300,
     prefix: "",
     suffix: "+",
     label: "LeetCode Solved",
@@ -33,11 +33,11 @@ const statsData = [
   {
     id: "certs",
     icon: Award,
-    target: 6,
+    target: 8,
     prefix: "",
     suffix: " Certs",
     label: "Industry Credentials",
-    sublabel: "Oracle, MongoDB, ServiceNow, NPTEL & Google",
+    sublabel: "Oracle, MongoDB, ServiceNow, Visa, NPTEL & Google",
   },
 ];
 

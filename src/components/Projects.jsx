@@ -106,6 +106,148 @@ const projectsData = [
     ],
   },
   {
+    id: "gramverse-ai",
+    title: "GramVerse AI: AI-Powered Rural Governance Platform",
+    summary:
+      "AI-driven platform for rural governance and village planning, integrating Gemini API, RAG with LangChain, interactive Leaflet GIS dashboards, and geospatial PostgreSQL/PostGIS.",
+    category: "GenAI & GovTech",
+    techStack: ["Gemini API", "LangChain", "RAG", "FastAPI", "React", "TypeScript", "Leaflet", "PostgreSQL/PostGIS"],
+    liveUrl: "https://github.com/udayraj-rgb",
+    sourceUrl: "https://github.com/udayraj-rgb",
+    image: "/gramverse-ai.jpg",
+    mockupGradient: "from-emerald-600/20 via-teal-600/10 to-transparent",
+    architecture: {
+      overview:
+        "Engineered an AI-first rural governance ecosystem combining LangChain-based Retrieval-Augmented Generation (RAG) with Google Gemini API and high-speed geospatial infrastructure. Features interactive GIS dashboards rendered with Leaflet and TypeScript for real-time village amenity mapping, land allocation planning, and civic scheme eligibility verification. FastAPI asynchronous microservices manage geospatial vector embeddings and PostGIS spatial queries.",
+      components: [
+        {
+          name: "Gemini & LangChain RAG Core",
+          detail: "Retrieval-Augmented Generation pipeline indexing government schemes, regional policies, and citizen queries.",
+        },
+        {
+          name: "FastAPI Geospatial Backend",
+          detail: "Async REST APIs handling spatial queries, geo-tagging, and high-concurrency civic analytics.",
+        },
+        {
+          name: "PostGIS Spatial Database",
+          detail: "PostgreSQL with PostGIS extension managing spatial polygons, village boundaries, and infrastructure telemetry.",
+        },
+        {
+          name: "Leaflet GIS Dashboard",
+          detail: "Interactive TypeScript mapping interface with heatmaps, resource layers, and village project tracking.",
+        },
+      ],
+    },
+    database: {
+      overview:
+        "PostgreSQL database with PostGIS spatial indexing for village boundaries, land parcels, and vector embeddings of welfare policies.",
+      tables: [
+        {
+          name: "village_amenities",
+          type: "PostGIS Collection",
+          columns: [
+            { name: "amenity_id UUID PRIMARY KEY", desc: "Unique infrastructure node identifier" },
+            { name: "geom GEOMETRY(Point, 4326)", desc: "Geographic coordinates of rural resource" },
+            { name: "category VARCHAR", desc: "Healthcare | Water | Schools | Electricity" },
+            { name: "operational_status VARCHAR", desc: "FUNCTIONAL | REPAIR_NEEDED" },
+          ],
+        },
+        {
+          name: "rag_scheme_embeddings",
+          type: "PostgreSQL / pgvector",
+          columns: [
+            { name: "scheme_id UUID PRIMARY KEY", desc: "Government welfare scheme reference" },
+            { name: "embedding VECTOR(768)", desc: "Semantic vector for RAG policy retrieval" },
+            { name: "eligibility_criteria TEXT", desc: "Standardized rural eligibility guidelines" },
+          ],
+        },
+      ],
+    },
+    challenges: [
+      {
+        title: "Contextual RAG Retrieval for Regional Policies",
+        solution:
+          "Optimized chunking strategies and hybrid dense vector retrieval to accurately answer rural scheme queries in regional contexts with zero hallucination.",
+      },
+      {
+        title: "High-Performance Geospatial Rendering",
+        solution:
+          "Implemented GeoJSON vector tiling and spatial indexing in PostGIS, ensuring sub-second rendering across thousands of rural land plots.",
+      },
+    ],
+  },
+  {
+    id: "hydrotwin-phm",
+    title: "HydroTwin-PHM: Digital Twin & Predictive Health Management",
+    summary:
+      "Digital Twin simulation for an IoT-based water purifier using ESP32, FreeRTOS, and real-time Chart.js telemetry dashboards to predict filter health and detect membrane fouling.",
+    category: "IoT & Predictive Analytics",
+    techStack: ["ESP32", "FreeRTOS", "IoT", "Machine Learning", "Chart.js", "Predictive Analytics", "C++"],
+    liveUrl: "https://github.com/udayraj-rgb",
+    sourceUrl: "https://github.com/udayraj-rgb",
+    image: "/hydrotwin-phm.jpg",
+    mockupGradient: "from-cyan-600/20 via-blue-600/10 to-transparent",
+    architecture: {
+      overview:
+        "Full-stack cyber-physical Digital Twin for IoT water purifiers leveraging ESP32 microcontrollers and FreeRTOS preemptive multitasking. Ingests flow rates, pressure sensors, and total dissolved solids (TDS) metrics to continuously calculate hydraulic resistance and membrane degradation. Machine learning models compute Remaining Useful Life (RUL) and schedule predictive maintenance before filter clogging or membrane fouling occurs.",
+      components: [
+        {
+          name: "ESP32 & FreeRTOS Firmware",
+          detail: "Real-time task scheduling for sensor telemetry, pressure transducers, and safety cut-offs.",
+        },
+        {
+          name: "Predictive PHM Engine",
+          detail: "Algorithmic regression models calculating Remaining Useful Life (RUL) and membrane fouling thresholds.",
+        },
+        {
+          name: "Chart.js Telemetry Dashboard",
+          detail: "High-frequency live time-series visualizer showing hydraulic resistance curves and water quality metrics.",
+        },
+        {
+          name: "Adaptive Anti-Scaling Controller",
+          detail: "Autonomous feedback loop adjusting pulse flushing and anti-scaling cycles based on water hardness.",
+        },
+      ],
+    },
+    database: {
+      overview:
+        "Time-series sensor telemetry store indexing hydraulic resistance, differential pressure, and remaining useful life projections.",
+      tables: [
+        {
+          name: "purifier_telemetry",
+          type: "Time-Series Store",
+          columns: [
+            { name: "device_id VARCHAR", desc: "Unique IoT purifier hardware identifier" },
+            { name: "flow_rate_lpm FLOAT", desc: "Live filtered water flow in liters per minute" },
+            { name: "hydraulic_resistance FLOAT", desc: "Membrane pressure drop ratio" },
+            { name: "timestamp TIMESTAMP", desc: "High-frequency telemetry logging time" },
+          ],
+        },
+        {
+          name: "maintenance_forecasts",
+          type: "PostgreSQL",
+          columns: [
+            { name: "forecast_id UUID PRIMARY KEY", desc: "Predictive maintenance incident reference" },
+            { name: "current_rul_hours FLOAT", desc: "Remaining Useful Life projection in hours" },
+            { name: "fouling_risk_level VARCHAR", desc: "LOW | MODERATE | CRITICAL" },
+          ],
+        },
+      ],
+    },
+    challenges: [
+      {
+        title: "Real-Time Sensor Telemetry under Constrained Hardware",
+        solution:
+          "Engineered non-blocking circular buffers and FreeRTOS task prioritization on ESP32 to prevent memory exhaustion and guarantee 100ms sensor sampling.",
+      },
+      {
+        title: "Accurate Remaining Useful Life (RUL) Estimation",
+        solution:
+          "Developed an adaptive decay model accounting for nonlinear flux decline, achieving predictive filter replacement warnings 14 days in advance.",
+      },
+    ],
+  },
+  {
     id: "arogya-sahayak",
     title: "Arogya Sahayak (HealthBot): AI Healthcare Assistant",
     summary:
