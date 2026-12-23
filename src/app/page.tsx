@@ -21,6 +21,8 @@ import {
   ShieldCheck,
   BookOpen,
   ExternalLink,
+  Trophy,
+  Medal,
 } from "lucide-react";
 
 export default function Home() {
@@ -204,6 +206,76 @@ export default function Home() {
                   <span>Verify on Credly</span>
                   <ExternalLink className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
                 </a>
+              </div>
+            </div>
+          </div>
+
+          {/* Achievements Section */}
+          <div className="mb-8 p-6 sm:p-8 rounded-2xl border border-subtle-border bg-[#0f1422]/60 backdrop-blur-sm">
+            <div className="flex items-center gap-3 mb-6">
+              <div className="p-2 rounded-lg bg-amber-500/10 text-amber-400">
+                <Trophy className="w-5 h-5" />
+              </div>
+              <div>
+                <h3 className="text-2xl sm:text-3xl font-bold text-white tracking-tight">
+                  Achievements
+                </h3>
+                <p className="text-sm text-slate-400">
+                  National-level hackathon honors, cybersecurity recognition &amp; academic excellence
+                </p>
+              </div>
+            </div>
+
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+              <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-3 hover:border-amber-400/40 transition-colors flex flex-col justify-between">
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-amber-500/10 text-amber-400 border border-amber-500/20">
+                      HACKATHON
+                    </span>
+                    <Trophy className="w-4 h-4 text-amber-400 shrink-0" />
+                  </div>
+                  <h4 className="text-sm sm:text-base font-bold text-white leading-snug">
+                    2nd Place &amp; Top 10 Finalist – Wells Fargo codeITon 2026
+                  </h4>
+                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Emerged as a Top 10 finalist among 42,000+ applicants and secured 2nd place in the Disaster Recovery Challenge (UC2) at the national-level hackathon.
+                  </p>
+                </div>
+              </div>
+
+              <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-3 hover:border-blue-400/40 transition-colors flex flex-col justify-between">
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-blue-500/10 text-blue-400 border border-blue-500/20">
+                      CYBERSECURITY
+                    </span>
+                    <ShieldCheck className="w-4 h-4 text-blue-400 shrink-0" />
+                  </div>
+                  <h4 className="text-sm sm:text-base font-bold text-white leading-snug">
+                    All India Top 30 – Visa Payment Security Track
+                  </h4>
+                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Ranked among the Top 30 participants across India in Visa&apos;s Payment Security Track, demonstrating expertise in cybersecurity and payment security fundamentals.
+                  </p>
+                </div>
+              </div>
+
+              <div className="p-5 rounded-xl border border-slate-800 bg-[#0b0f19] space-y-3 hover:border-cyan-400/40 transition-colors flex flex-col justify-between">
+                <div className="space-y-2.5">
+                  <div className="flex items-center justify-between gap-2">
+                    <span className="px-2.5 py-1 rounded-full text-[11px] font-mono font-semibold bg-cyan-500/10 text-cyan-400 border border-cyan-500/20">
+                      ACADEMICS
+                    </span>
+                    <Medal className="w-4 h-4 text-cyan-400 shrink-0" />
+                  </div>
+                  <h4 className="text-sm sm:text-base font-bold text-white leading-snug">
+                    Academic Rank 1 – VIT Bhopal University
+                  </h4>
+                  <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
+                    Secured first rank in the second year of B.Tech in Computer Science and Engineering with a perfect 10/10 SGPA.
+                  </p>
+                </div>
               </div>
             </div>
           </div>
